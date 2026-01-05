@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/My-Portfolio/static/css/main.1081ce3c.css",
+    "main.js": "/My-Portfolio/static/js/main.5d313a0f.js",
+    "static/css/64.bba8fa55.chunk.css": "/My-Portfolio/static/css/64.bba8fa55.chunk.css",
+    "static/js/64.d8f3b305.chunk.js": "/My-Portfolio/static/js/64.d8f3b305.chunk.js",
+    "static/css/769.b3cbb36b.chunk.css": "/My-Portfolio/static/css/769.b3cbb36b.chunk.css",
+    "static/js/769.cc8adf1f.chunk.js": "/My-Portfolio/static/js/769.cc8adf1f.chunk.js",
+    "static/media/Montserrat-Regular.ttf": "/My-Portfolio/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
+    "static/media/IOT.jpeg": "/My-Portfolio/static/media/IOT.f757ba212c33661b7b59.jpeg",
+    "static/media/pwithdjango.jpeg": "/My-Portfolio/static/media/pwithdjango.384fe6d444da4e7772ff.jpeg",
+    "static/media/HTML5.jpeg": "/My-Portfolio/static/media/HTML5.810edaa989ef72388d20.jpeg",
+    "static/media/euphoria.jpeg": "/My-Portfolio/static/media/euphoria.5c8d1a47680753e6408c.jpeg",
+    "static/media/Agustina.woff": "/My-Portfolio/static/media/Agustina.eb0c59dda4cc308cba96.woff",
+    "static/media/lens.jpeg": "/My-Portfolio/static/media/lens.29dfbb52d4f7eb558cad.jpeg",
+    "static/media/qk.jpeg": "/My-Portfolio/static/media/qk.ccf3afd3fbbc23cbda30.jpeg",
+    "static/media/quiz.jpeg": "/My-Portfolio/static/media/quiz.fd6c569b050742f3fa82.jpeg",
+    "static/media/css.jpeg": "/My-Portfolio/static/media/css.c2e7102ddbaaa1d9e444.jpeg",
+    "static/media/me.jpeg": "/My-Portfolio/static/media/me.4795106ccb2f75d233dc.jpeg",
+    "static/media/poster.jpeg": "/My-Portfolio/static/media/poster.7afbeedbcb28b14c686e.jpeg",
+    "static/media/manOnTable.svg": "/My-Portfolio/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
+    "static/media/datasc.jpeg": "/My-Portfolio/static/media/datasc.468198dc3fb1a5fda395.jpeg",
+    "static/media/quoraLogo.png": "/My-Portfolio/static/media/quoraLogo.85eb29f4d52320c8ed99.png",
+    "static/media/developerActivity.svg": "/My-Portfolio/static/media/developerActivity.2c0445cae86f4243433a2f5a22b2c031.svg",
+    "static/media/airbnbLogo.png": "/My-Portfolio/static/media/airbnbLogo.e8497507db673acd3991.png",
+    "static/media/mhmslogo.png": "/My-Portfolio/static/media/mhmslogo.ae04cd1c61837c6f5e36.png",
+    "static/media/facebookLogo.png": "/My-Portfolio/static/media/facebookLogo.f46d68b24e9b4f73ee8b.png",
+    "static/media/skill.svg": "/My-Portfolio/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
+    "index.html": "/My-Portfolio/index.html",
+    "static/media/talksCardBack.svg": "/My-Portfolio/static/media/talksCardBack.73ed1545d58273ba64b0.svg",
+    "main.1081ce3c.css.map": "/My-Portfolio/static/css/main.1081ce3c.css.map",
+    "main.5d313a0f.js.map": "/My-Portfolio/static/js/main.5d313a0f.js.map",
+    "64.bba8fa55.chunk.css.map": "/My-Portfolio/static/css/64.bba8fa55.chunk.css.map",
+    "64.d8f3b305.chunk.js.map": "/My-Portfolio/static/js/64.d8f3b305.chunk.js.map",
+    "769.b3cbb36b.chunk.css.map": "/My-Portfolio/static/css/769.b3cbb36b.chunk.css.map",
+    "769.cc8adf1f.chunk.js.map": "/My-Portfolio/static/js/769.cc8adf1f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1081ce3c.css",
+    "static/js/main.5d313a0f.js"
+  ]
+}
